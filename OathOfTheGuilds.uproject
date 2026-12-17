@@ -1,0 +1,8 @@
+{
+  "FileVersion": 3,
+  "EngineAssociation": "5.5",
+  "Category": "Games",
+  "Description": "OathOfTheGuilds - original instanced dark fantasy RPG starter",
+  "Modules": [{"Name":"OathOfTheGuilds","Type":"Runtime","LoadingPhase":"Default"}],
+  "Plugins": [{"Name":"GameplayAbilities","Enabled":true}]
+}

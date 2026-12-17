@@ -1,0 +1,2 @@
+OK: project JSON, plugin, UHT include order, local includes, 8 slot bindings, 2 unique 8-slot loadouts
+NOT TESTED: UBT/UHT build, PIE, replication, gameplay, packaging.
